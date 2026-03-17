@@ -1,6 +1,3 @@
-
-
-
 import cv2
 
 detect = cv2.CascadeClassifier("haarcascade_frontalface_default.xml") # This loads a face detection model.
